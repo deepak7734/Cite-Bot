@@ -1,0 +1,7 @@
+streamlit
+langchain
+langchain-text-splitters
+pymupdf
+openai
+sentence_transformers
+python-dotenv
